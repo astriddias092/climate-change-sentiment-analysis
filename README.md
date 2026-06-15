@@ -13,5 +13,9 @@ This project applies Natural Language Processing (NLP) techniques and text minin
 * **Title vs. Comment Alignment:** Sentiment scoring applied to video titles demonstrated that whether a title is phrased positively or negatively, the resulting community comments tend to remain generally neutral and objective.
 * **Text Processing Pipeline:** Implemented text cleaning mechanics to filter high-frequency stop-words across sentiment categories, enabling clearer data mining of keyword occurrences.
 
+## 📺 Project Presentation Video
+Click the link below to watch my full video walkthrough explaining the methodology and insights for this project:
+
+👉 [Watch my Climate Change Sentiment Analysis Presentation on YouTube](https://youtu.be/v_1nxW5jGkw)
 ---
 *Note: This project was completed as a High-Distinction (HD) capstone sprint for SIT112: Introduction to Data Science and AI.*
